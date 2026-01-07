@@ -1,0 +1,3 @@
+<manifest package="com.example.phone">
+    <application android:label="LibraryWatch Phone Companion" />
+</manifest>
